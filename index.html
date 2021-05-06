@@ -1,22 +1,256 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-</head>
-<body>
-  <nav class="navbar navbar-dark bg-dark">
-    <span class="navbar-brand mb-0 h1">orteez</span>
-  </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christian Ortiz - Resume</title>
+    <meta name="description" content="" />
+    <meta name="author" content="" />
 
-  <div class="container center">
-    <h1>Christian Ortiz</h1>
-  </div>
-  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
-  
-</body>
+    <!-- Script
+    ================================================== -->
+    <script src="js/modernizr.js"></script>
+
+    <link rel="shortcut icon" href="favicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+    />
+  </head>
+
+  <body>
+    <header id="home">
+      <nav class="navbar navbar-expand-sm navbar-light">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mr-auto ml-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#resume">Resume</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- 
+    <div id="resume-counter">Counter <a id="closeCounter">[close]</a></div>
+  -->
+
+      <div class="container">
+        <div class="jumbotron jumbotron-fluid">
+          <h1 class="display-4 text-center">Christian Ortiz</h1>
+          <p class="lead">
+            I'm a <span>Software Consultant</span> who enjoys solving tough
+            problems. I dabble in <span>data science</span> and
+            <span>web development</span> in the cloud.
+          </p>
+          <hr class="my-4" />
+          <a href="https://twitter.com/chrisorteez"
+            ><i class="bi bi-twitter"></i
+          ></a>
+          <a href="https://www.linkedin.com/in/ortizc"
+            ><i class="bi bi-linkedin"></i
+          ></a>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section
+  ================================================== -->
+    <section id="about">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 text-center text-md-left p-2 my-auto">
+            <img
+              class="profile"
+              src="images/profilepic.jpg"
+              alt=""
+              style="width: 175px"
+            />
+          </div>
+          <div class="col-md-9">
+            <h2>About Me</h2>
+
+            <p>
+              I'm an Associate Consultant at Saama where I use my software
+              development and data science skills to solve problems. I am also
+              currently pursuing my Masters degree online from the University of
+              Illinois. I got my Bachelors degree in Computer Science from UC
+              Santa Cruz. My hobbies in include watching NBA basketball, playing
+              VALORANT, and going on adventures with my girlfriend and our
+              adorable dog Blue.
+            </p>
+
+            <div class="">
+              <div class="columns contact-details">
+                <h2>Contact Details</h2>
+                <p class="address">
+                  <span>Christian Ortiz</span><br />
+                  <span><a href="tel:9494120487">(949) 412-0487</a></span>
+                  <span
+                    ><a href="mailto:christianortiz1748@gmail.com"
+                      >christianortiz1748@gmail.com</a
+                    ></span
+                  >
+                </p>
+              </div>
+            </div>
+            <!-- end row -->
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section End-->
+
+    <section id="resume">
+      <!-- Education
+     ----------------------------------------------- -->
+      <div class="container">
+        <h1>Education</h1>
+        <h3>University of Illinois Urbana-Champaign</h3>
+        <p class="info">
+          Master of Computer Science<span>&bull;</span>
+          <em class="date">present</em>
+        </p>
+        <h3>University of California, Santa Cruz</h3>
+        <p class="info">
+          Bachelor of Science, Computer Science <span>&bull;</span>
+          <em class="date">December 2019</em>
+        </p>
+
+        <p>
+          Course Work: Algorithms and Analysis, Distributed Systems, Applied
+          Machine Learning, GPU programming, Software Engineering, Data
+          Structures, Computer System Design
+        </p>
+      </div>
+
+      <!-- Work
+     ----------------------------------------------- -->
+      <div class="container">
+        <h1>Work</h1>
+
+        <h3>Saama</h3>
+        <p class="info">
+          Associate Consultant<em class="date">July 2020 - Present</em>
+        </p>
+        Currently developing proof of concepts for clients that spans web
+        developement, machine learning, and visualization tools.
+
+        <h3>Macy's</h3>
+        <p class="info">
+          Software Engineering Intern <span>&bull;</span>
+          <em class="date">June 2019 - August 2019</em>
+        </p>
+        Worked with Digital Support team to build tools to detect anomalies in
+        site metrics. Built web scraping tool to gather and clean data from
+        multiple endpoints. Performed time series analysis to create features
+        and forcast anomalies.
+
+        <h3>Accolade</h3>
+        <p class="info">
+          Data Engineering Intern <span>&bull;</span>
+          <em class="date">January 2019 - June 2019</em>
+        </p>
+        Developed Modular Data Pipeline to streamline data processing by
+        creating reusable functions. Created end-to-end machine learning system
+        to predict when customers would call.
+
+        <h3>iD Tech</h3>
+        <p class="info">
+          Computer Science Instructor<span>&bull;</span>
+          <em class="date">June 2018 - August 2018</em>
+        </p>
+        Taught programming and computer science topics to children in various
+        age groups. Topics included web development, python, game developement
+        using Lua.
+      </div>
+
+      <!-- Skills
+     ----------------------------------------------- -->
+      <div class="container">
+        <h1>Skills</h1>
+        <b>Web Devlopemnt</b>
+        <p>React, Node, Postgres, MongoDB</p>
+        <b>Programming Languages</b>
+        <p>python, C/C++, javascript, typescript, go</p>
+
+        <b>Tool & Technologies</b>
+        <p>AWS, Azure, Docker, Tableau</p>
+
+        <b>Concepts</b>
+        <p>
+          Distributed Systems, Natural Language Processing, Time Series
+          Analysis, Machine Learning, Data Analysis
+        </p>
+      </div>
+    </section>
+    <!-- Resume Section End-->
+
+    <!-- Contact Section
+  ================================================== -->
+    <section id="contact">
+      <div class="container">
+        <h4>Contact Information</h4>
+        <p class="address">
+          Christian Ortiz<br />
+          <span><a href="tel:9494120487">(949) 412-0487</a></span>
+          <span
+            ><a href="mailto:christianortiz1748@gmail.com"
+              >christianortiz1748@gmail.com</a
+            ></span
+          >
+        </p>
+      </div>
+    </section>
+    <!-- Contact Section End-->
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script>
+      window.jQuery ||
+        document.write('<script src="js/jquery-1.10.2.min.js"><\/script>');
+    </script>
+    <script
+      type="text/javascript"
+      src="js/jquery-migrate-1.2.1.min.js"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+      integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
+      integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/init.js"></script>
+  </body>
 </html>
