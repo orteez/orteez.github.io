@@ -35,7 +35,7 @@ section { margin-top: 48px; }
   display: inline-flex; align-items: center; gap: 8px;
   color: var(--fg); border: 1px solid var(--line); padding: 6px 14px; font-size: 0.9rem;
 }
-.links svg { width: 16px; height: 16px; flex: none; }
+.links svg { width: 16px; height: 16px; flex: none; display: block; }
 .links a:hover { border-color: var(--fg); text-decoration: none; }
 
 ul { list-style: none; }
