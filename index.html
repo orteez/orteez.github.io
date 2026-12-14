@@ -1,245 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Christian Ortiz-Belardes - Resume</title>
-  <meta name="description" content="" />
-  <meta name="author" content="" />
-
-  <!-- Script
-    ================================================== -->
-  <script src="js/modernizr.js"></script>
-
-  <link rel="shortcut icon" href="favicon.png" />
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
-    integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous" />
-  <link rel="stylesheet" href="index.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christian Ortiz-Belardes</title>
+  <meta name="description" content="Christian Ortiz-Belardes — Software Engineer. Resume, projects, and links.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <header id="home">
-    <nav class="navbar navbar-expand-sm navbar-light">
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav mr-auto ml-auto">
-          <li class="nav-item">
-            <a class="nav-link" href="#home">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#about">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#resume">Resume</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#contact">Contact</a>
-          </li>
-        </ul>
+  <main>
+    <header>
+      <img src="images/profilepic.jpg" alt="Christian Ortiz-Belardes" width="72" height="72">
+      <div>
+        <h1>Christian Ortiz-Belardes</h1>
+        <p class="muted">Software Engineer · U.S. Bank</p>
       </div>
+    </header>
+
+    <p>
+      Full-stack engineer with 5+ years across retail, healthcare, finance and ERP software.
+      Currently building integrations and transaction services for the TravelBank expense app.
+      I like projects that cross disciplines, sci-fi, sports and the occasional tee time.
+    </p>
+
+    <nav class="links">
+      <a href="https://github.com/orteez">GitHub</a>
+      <a href="https://www.linkedin.com/in/ortizc">LinkedIn</a>
+      <a href="https://twitter.com/chrisorteez">X / Twitter</a>
+      <a href="mailto:christianortiz1748@gmail.com">Email</a>
     </nav>
 
-    <!-- 
-    <div id="resume-counter">Counter <a id="closeCounter">[close]</a></div>
-  -->
+    <section>
+      <h2>Projects</h2>
+      <ul class="list">
+        <li>
+          <a href="https://github.com/orteez/ff-trade-analyzer">ff-trade-analyzer</a>
+          <span class="tag">Python</span>
+          <p>Find win-win fantasy football trades across your whole league (ESPN, Sleeper, CSV).</p>
+        </li>
+        <li>
+          <a href="https://github.com/orteez/teammate-chain">teammate-chain</a>
+          <span class="tag">TypeScript</span>
+          <p>Sports trivia: name the teammate from the teams they played for, against the clock.</p>
+        </li>
+        <li>
+          <a href="https://word-ladder-puce.vercel.app">word-ladder</a>
+          <span class="tag">Go</span>
+          <p>Word ladder puzzle game. <a href="https://github.com/orteez/word-ladder">Source</a></p>
+        </li>
+        <li>
+          <a href="https://github.com/orteez/expense-tracker">expense-tracker</a>
+          <span class="tag">React · Go · Postgres</span>
+          <p>Full-stack expense tracking app.</p>
+        </li>
+        <li>
+          <a href="https://github.com/orteez/design-patterns-go">design-patterns-go</a>
+          <span class="tag">Go</span>
+          <p>Classic design patterns implemented in Go.</p>
+        </li>
+        <li>
+          <a href="https://github.com/orteez/data-science-structured">data-science-structured</a>
+          <span class="tag">Docker</span>
+          <p>Easy way to set up any data science project using Docker.</p>
+        </li>
+      </ul>
+      <p class="muted"><a href="https://github.com/orteez?tab=repositories">All repositories →</a></p>
+    </section>
 
-    <div class="container">
-      <div class="jumbotron jumbotron-fluid">
-        <h1 class="display-4 text-center">Christian Ortiz-Belardes</h1>
-        <p class="lead">
-          I'm a <span>Software Engineer</span> with over 5 years of full-stack experience. I have experience working in
-          various industries including retail, healthcare, and finance. I enjoy working on projects that span multiple
-          disciplines and learning new technologies.
-        </p>
-        <hr class="my-4" />
-        <a href="https://twitter.com/chrisorteez"><i class="bi bi-twitter"></i></a>
-        <a href="https://www.linkedin.com/in/ortizc"><i class="bi bi-linkedin"></i></a>
-      </div>
-    </div>
-  </header>
+    <section>
+      <h2>Experience</h2>
+      <ul class="timeline">
+        <li>
+          <div class="row"><strong>U.S. Bank</strong><span class="muted">Aug 2025 – Present</span></div>
+          <div class="muted">Software Engineer II</div>
+          <p>Integrations &amp; Transactions team for TravelBank. Microservices integrating with third-party APIs.</p>
+        </li>
+        <li>
+          <div class="row"><strong>Zumasys</strong><span class="muted">Jun 2021 – Aug 2025</span></div>
+          <div class="muted">Software Developer</div>
+          <p>Built features for the Rover ERP desktop and web apps; gathered requirements and supported customers.</p>
+        </li>
+        <li>
+          <div class="row"><strong>Saama</strong><span class="muted">Jul 2020 – Jun 2021</span></div>
+          <div class="muted">Associate Consultant</div>
+          <p>Client proofs of concept spanning web development, machine learning and visualization.</p>
+        </li>
+        <li>
+          <div class="row"><strong>Macy's</strong><span class="muted">Jun – Aug 2019</span></div>
+          <div class="muted">Software Engineering Intern</div>
+          <p>Anomaly detection on site metrics; scraping pipelines and time series forecasting.</p>
+        </li>
+        <li>
+          <div class="row"><strong>Accolade</strong><span class="muted">Jan – Jun 2019</span></div>
+          <div class="muted">Data Engineering Intern</div>
+          <p>Modular data pipeline and an end-to-end ML system predicting customer calls.</p>
+        </li>
+        <li>
+          <div class="row"><strong>iD Tech</strong><span class="muted">Jun – Aug 2018</span></div>
+          <div class="muted">Computer Science Instructor</div>
+          <p>Taught web development, Python and Lua game development.</p>
+        </li>
+      </ul>
+    </section>
 
-  <!-- About Section
-  ================================================== -->
-  <section id="about">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-3 text-center text-md-left p-2 my-auto">
-          <img class="profile" src="images/profilepic.jpg" alt="" style="width: 175px" />
-        </div>
-        <div class="col-md-9">
-          <h2>About Me</h2>
+    <section>
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li>
+          <div class="row"><strong>UC Santa Cruz</strong><span class="muted">2019</span></div>
+          <div class="muted">B.S. Computer Science</div>
+        </li>
+        <li>
+          <div class="row"><strong>Saddleback College</strong><span class="muted">2017</span></div>
+          <div class="muted">A.S. Computer Science</div>
+        </li>
+      </ul>
+    </section>
 
-          <p>
-            I'm Software Engineer at US Bank where I work on the TravelBank expense application.
-            I have experience working in various industries including retail, healthcare, and finance. I enjoy working
-            on projects that span multiple disciplines and learning new technologies.
-            In my free time (whats that) I enjoy reading sci-fi,watching sports, getting a tee time at the golf course,
-            and trying out new technologies.
-            Hopefully, I can use this website to share my projects and experience with others. Feel free to reach out if
-            you want to connect or have any questions!
-          </p>
-
-          <div class="">
-            <div class="columns contact-details">
-              <h2>Contact Details</h2>
-              <p class="address">
-                <span>Christian Ortiz-Belardes</span><br />
-                <span><a href="tel:9494120487">(949) 412-0487</a></span>
-                <span><a href="mailto:christianortiz1748@gmail.com">christianortiz1748@gmail.com</a></span>
-              </p>
-            </div>
-          </div>
-          <!-- end row -->
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- About Section End-->
-
-  <section id="resume">
-
-    <!-- Work
-     ----------------------------------------------- -->
-    <div class="container">
-      <h1>Work</h1>
-
-      <h3>U.S Bank</h3>
-      <p class="info">
-        Software Engineer II<em class="date">August 2025 - Present</em>
+    <section>
+      <h2>Skills</h2>
+      <p class="skills">
+        <span>TypeScript</span><span>JavaScript</span><span>Python</span><span>Go</span><span>C/C++</span>
+        <span>React</span><span>Node</span><span>Postgres</span><span>MongoDB</span>
+        <span>AWS</span><span>Azure</span><span>Docker</span>
+        <span>Distributed Systems</span><span>Machine Learning</span><span>Data Analysis</span>
       </p>
-      Integrations and Transactions team for the TravelBank expense application. Building and maintaining microservices that
-      integrate with various third party APIs.
+    </section>
 
-      <h3>Zumasys</h3>
-      <p class="info">
-        Software Developer<em class="date">June 2021 - August 2025</em>
-      </p>
-      Worked on Rover ERP desktop and web application. Built new features and maintained existing codebase. Worked with customers to gather requirements and provide support.
-
-      <h3>Saama</h3>
-      <p class="info">
-        Associate Consultant<em class="date">July 2020 - June 2021</em>
-      </p>
-      Developing proof of concepts for clients that spans web
-      development, machine learning, and visualization tools.
-
-      <h3>Macy's</h3>
-      <p class="info">
-        Software Engineering Intern <span>&bull;</span>
-        <em class="date">June 2019 - August 2019</em>
-      </p>
-      Worked with Digital Support team to build tools to detect anomalies in
-      site metrics. Built web scraping tool to gather and clean data from
-      multiple endpoints. Performed time series analysis to create features
-      and forecast anomalies.
-
-      <h3>Accolade</h3>
-      <p class="info">
-        Data Engineering Intern <span>&bull;</span>
-        <em class="date">January 2019 - June 2019</em>
-      </p>
-      Developed Modular Data Pipeline to streamline data processing by
-      creating reusable functions. Created end-to-end machine learning system
-      to predict when customers would call.
-
-      <h3>iD Tech</h3>
-      <p class="info">
-        Computer Science Instructor<span>&bull;</span>
-        <em class="date">June 2018 - August 2018</em>
-      </p>
-      Taught programming and computer science topics to children in various
-      age groups. Topics included web development, python, game development
-      using Lua.
-
-      <h3>Subway</h3>
-      <p class="info">
-        Sandwich Artist<span>&bull;</span>
-        <em class="date">March 2012 - April 2015</em>
-      </p>
-      Made sandwiches and provided customer service in a fast paced environment.
-    </div>
-
-    <!-- Education
-     ----------------------------------------------- -->
-    <div class="container">
-      <h3>University of California, Santa Cruz</h3>
-      <p class="info">
-        Bachelor of Science, Computer Science <span>&bull;</span>
-        <em class="date">December 2019</em>
-      </p>
-
-      <p>
-        Course Work: Algorithms and Analysis, Distributed Systems, Applied
-        Machine Learning, GPU programming, Software Engineering, Data
-        Structures, Computer System Design
-      </p>
-
-      <h3>Saddleback College</h3>
-      <p class="info">
-        Associate of Science, Computer Science <span>&bull;</span>
-        <em class="date">May 2017</em>
-      </p>
-
-      <p>
-        Transfer
-      </p>
-    </div>
-
-    <!-- Skills
-     ----------------------------------------------- -->
-    <div class="container">
-      <h1>Skills</h1>
-      <b>Web Devlopemnt</b>
-      <p>React, Node, Postgres, MongoDB</p>
-      <b>Programming Languages</b>
-      <p>python, C/C++, javascript, typescript, go</p>
-
-      <b>Tool & Technologies</b>
-      <p>AWS, Azure, Docker, Tableau</p>
-
-      <b>Concepts</b>
-      <p>
-        Distributed Systems, Natural Language Processing, Time Series
-        Analysis, Machine Learning, Data Analysis
-      </p>
-    </div>
-  </section>
-  <!-- Resume Section End-->
-
-  <!-- Contact Section
-  ================================================== -->
-  <section id="contact">
-    <div class="container">
-      <h4>Contact Information</h4>
-      <p class="address">
-        Christian Ortiz-Belardes<br />
-        <span><a href="tel:9494120487">(949) 412-0487</a></span>
-        <span><a href="mailto:christianortiz1748@gmail.com">christianortiz1748@gmail.com</a></span>
-      </p>
-    </div>
-  </section>
-  <!-- Contact Section End-->
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-  <script>
-    window.jQuery ||
-      document.write('<script src="js/jquery-1.10.2.min.js"><\/script>');
-  </script>
-  <script type="text/javascript" src="js/jquery-migrate-1.2.1.min.js"></script>
-
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-    crossorigin="anonymous"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
-    integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
-    crossorigin="anonymous"></script>
-  <script src="js/init.js"></script>
+    <footer class="muted">© <span id="y">2026</span> Christian Ortiz-Belardes</footer>
+  </main>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
-
 </html>
