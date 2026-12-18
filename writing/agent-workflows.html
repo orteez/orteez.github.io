@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building with agents: a strict core and loud checks · Christian Ortiz-Belardes</title>
+  <meta name="description" content="What I've learned setting up projects so AI agents can build them reliably: briefs, binding decisions, an immutable core, and checks that fail loudly.">
+  <link rel="canonical" href="https://orteez.github.io/writing/agent-workflows.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://orteez.github.io/writing/agent-workflows.html">
+  <meta property="og:title" content="Building with agents: a strict core and loud checks">
+  <meta property="og:description" content="What I've learned setting up projects so AI agents can build them reliably.">
+  <meta property="og:image" content="https://orteez.github.io/images/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@chrisorteez">
+  <meta property="article:published_time" content="2026-12-18">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css?v=4">
+</head>
+<body>
+  <main>
+    <p class="back"><a href="/">← Christian Ortiz-Belardes</a></p>
+    <article>
+      <h1>Building with agents: a strict core and loud checks</h1>
+      <p class="muted">December 2026</p>
+
+      <p>
+        Most of what I've built on the side this year was written largely by AI agents: an ERP kernel
+        (<a href="https://github.com/orteez/tenon">tenon</a>), a browser RTS with a deterministic lockstep simulation
+        (<a href="https://github.com/orteez/faultline">faultline</a>) and a mobile-first blogging app
+        (<a href="https://github.com/orteez/pocket-press">pocket-press</a>). The code was the easy part. The work that
+        paid off was setting up each repository so an agent could pick up a task cold and land it without me
+        watching every step. These are the patterns I keep reusing.
+      </p>
+
+      <h2>1. Write the brief before the code</h2>
+      <p>
+        pocket-press's README opens with a note for the building session: read all of it before scaffolding, follow the
+        build order in section 12, and raise the open questions in section 13 with me instead of guessing. That last
+        part matters most. An agent will fill any gap with a plausible guess, so the brief has to say where the gaps
+        are and what to do about them.
+      </p>
+
+      <h2>2. Make decisions binding, and write them down</h2>
+      <p>
+        faultline has 25 architecture decision records; tenon has six. They aren't documentation for later. They're the
+        rules an agent reads before touching a subsystem ("read ADR-0003, 0004, 0005, 0012, 0013 and 0014 before touching
+        the sim"). Without them every session relitigates the same choices, and the codebase drifts a little each time.
+      </p>
+
+      <h2>3. Split the repo into what agents can change and what they can't</h2>
+      <p>
+        tenon's rule is to make the core invariants immutable and treat every feature and UI as disposable,
+        agent-generated config. The double-entry ledger, permissions and audit log live in packages agents don't
+        edit. Business modules are small, isolated slices they can write, rewrite and throw away. faultline does the
+        same at the task level: one ticket, one branch, one agent, and touch only the paths the ticket lists. Root
+        configs belong to a single owner, and an agent that needs a change there reports it instead of making it.
+      </p>
+
+      <h2>4. Turn every rule into a check that fails</h2>
+      <p>
+        A rule an agent can break silently will get broken. In faultline the simulation must be deterministic, so
+        <code>Math.random</code>, <code>Date.now</code> and floating-point trig are banned, and a test enforces the
+        ban. Golden replays catch any change that alters game state, and a version check fails if the change didn't
+        bump the version. tenon gates every change on an invariant harness that fuzzes the ledger. The agent doesn't
+        have to remember the rules; it has to make the checks pass.
+      </p>
+
+      <h2>5. Give agents real tools, not guesses</h2>
+      <p>
+        When an agent needs to know whether a balance change matters, it shouldn't reason about it. It should run the
+        game. faultline's developer CLI plays headless matches far faster than real time, and every command takes
+        <code>--json</code> so agents can parse the result instead of scraping text. The more questions a project can
+        answer with a command, the fewer an agent answers with a guess.
+      </p>
+
+      <h2>6. Ask for receipts</h2>
+      <p>
+        Every handoff ends the same way: list the commands you ran and what they returned, and say plainly if something
+        failed for reasons outside the task. "Done" without receipts isn't done.
+      </p>
+
+      <h2>What I'm testing next</h2>
+      <p>
+        The next step is pointing these patterns at internal tools: giving agents a narrow, well-checked surface for
+        building the small apps teams always need but never get to, so engineers spend their time on the parts that
+        need judgment. I'll write up what works.
+      </p>
+    </article>
+
+    <footer class="muted"><a href="/">← Back home</a></footer>
+  </main>
+</body>
+</html>
