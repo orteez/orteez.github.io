@@ -30,6 +30,9 @@ h2 {
 }
 section { margin-top: 48px; }
 
+.now { margin-top: 16px; }
+.now .muted { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin-right: 8px; }
+
 .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
 .links a {
   display: inline-flex; align-items: center; gap: 8px;
