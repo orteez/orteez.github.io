@@ -10,15 +10,20 @@
   <meta property="og:url" content="https://orteez.github.io/writing/agent-workflows.html">
   <meta property="og:title" content="Building with agents: a strict core and loud checks">
   <meta property="og:description" content="What I've learned setting up projects so AI agents can build them reliably.">
-  <meta property="og:image" content="https://orteez.github.io/images/og.jpg">
+  <meta property="og:image" content="https://orteez.github.io/images/og.jpg?v=2">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@chrisorteez">
   <meta property="article:published_time" content="2026-12-18">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/style.css?v=4">
+  <link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css?v=6">
+  <meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c1524" media="(prefers-color-scheme: dark)">
 </head>
 <body>
+  <div class="terrain small" aria-hidden="true"></div>
   <main>
     <p class="back"><a href="/">← Christian Ortiz-Belardes</a></p>
     <article>
@@ -36,15 +41,15 @@
 
       <h2>1. Write the brief before the code</h2>
       <p>
-        pocket-press's README opens with a note for the building session: read all of it before scaffolding, follow the
-        build order in section 12, and raise the open questions in section 13 with me instead of guessing. That last
+        pocket-press's README opens with a note for the building session: start with the repo
+        map and rules, follow the build order in section 12, and raise the open questions in section 13 with me instead of guessing. That last
         part matters most. An agent will fill any gap with a plausible guess, so the brief has to say where the gaps
         are and what to do about them.
       </p>
 
       <h2>2. Make decisions binding, and write them down</h2>
       <p>
-        faultline has 25 architecture decision records; tenon has six. They aren't documentation for later. They're the
+        faultline has 33 architecture decision records; tenon has 16. They aren't documentation for later. They're the
         rules an agent reads before touching a subsystem ("read ADR-0003, 0004, 0005, 0012, 0013 and 0014 before touching
         the sim"). Without them every session relitigates the same choices, and the codebase drifts a little each time.
       </p>
@@ -70,14 +75,14 @@
       <h2>5. Give agents real tools, not guesses</h2>
       <p>
         When an agent needs to know whether a balance change matters, it shouldn't reason about it. It should run the
-        game. faultline's developer CLI plays headless matches far faster than real time, and every command takes
-        <code>--json</code> so agents can parse the result instead of scraping text. The more questions a project can
+        game. faultline's developer CLI plays headless matches far faster than real time, and every simulation command
+        takes <code>--json</code> so agents can parse the result instead of scraping text. The more questions a project can
         answer with a command, the fewer an agent answers with a guess.
       </p>
 
       <h2>6. Ask for receipts</h2>
       <p>
-        Every handoff ends the same way: list the commands you ran and what they returned, and say plainly if something
+        In faultline, every handoff ends the same way: list the commands you ran and what they returned, and say plainly if something
         failed for reasons outside the task. "Done" without receipts isn't done.
       </p>
 
