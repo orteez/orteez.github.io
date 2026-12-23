@@ -66,3 +66,5 @@ ul { list-style: none; }
 @media (max-width: 480px) { .skills { grid-template-columns: 1fr; gap: 0; } .skills dd { margin-bottom: 8px; } }
 
 footer { margin-top: 64px; font-size: 0.85rem; }
+
+.shot { display: block; width: 100%; height: auto; margin-top: 12px; border: 1px solid var(--line); }
