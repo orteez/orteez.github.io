@@ -64,6 +64,7 @@ ul { list-style: none; }
 .tag { font-size: 0.8rem; color: var(--muted); margin-left: 8px; }
 .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0 12px; }
 .row .muted, .timeline .muted { font-size: 0.92rem; }
+.also { margin-bottom: 12px; }
 .shot { display: block; width: 100%; height: auto; margin-top: 14px; border: 1px solid var(--line); border-radius: 6px; }
 
 .skills { display: grid; grid-template-columns: max-content 1fr; gap: 6px 24px; }
